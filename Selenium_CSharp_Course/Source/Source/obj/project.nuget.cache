@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "YENrp3rz1uk=",
+  "success": true,
+  "projectFilePath": "D:\\Hoc_Tap\\TU_HOC\\C#,selenium,python_tailieu\\Selenium_CSharp_Course\\Source\\Source\\Phan01.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\selenium.support\\4.41.0\\selenium.support.4.41.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\selenium.webdriver\\4.41.0\\selenium.webdriver.4.41.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\selenium.webdriver.chromedriver\\145.0.7632.11700\\selenium.webdriver.chromedriver.145.0.7632.11700.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\seleniumextras.waithelpers\\1.0.2\\seleniumextras.waithelpers.1.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

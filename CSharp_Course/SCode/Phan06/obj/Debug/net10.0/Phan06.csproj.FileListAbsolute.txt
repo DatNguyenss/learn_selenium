@@ -1,0 +1,14 @@
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\Phan06.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\Phan06.AssemblyInfoInputs.cache
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\Phan06.AssemblyInfo.cs
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\Phan06.csproj.CoreCompileInputs.cache
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\bin\Debug\net10.0\Phan06.exe
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\bin\Debug\net10.0\Phan06.deps.json
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\bin\Debug\net10.0\Phan06.runtimeconfig.json
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\bin\Debug\net10.0\Phan06.dll
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\bin\Debug\net10.0\Phan06.pdb
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\Phan06.dll
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\refint\Phan06.dll
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\Phan06.pdb
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\Phan06.genruntimeconfig.cache
+D:\Hoc_Tap\TU_HOC\C#,selenium,python_tailieu\CSharp_Course\SCode\Phan06\obj\Debug\net10.0\ref\Phan06.dll
