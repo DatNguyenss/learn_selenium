@@ -1,0 +1,16 @@
+demo/
+
+# Visual Studio / VS Code
+**/.vs/
+**/*.suo
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+**/.vscode/
+
+# Build outputs
+**/bin/
+**/obj/
+
+# Logs
+**/*.log

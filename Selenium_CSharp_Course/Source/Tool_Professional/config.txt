@@ -1,0 +1,6 @@
+# Ví dụ cấu hình đơn giản
+BASE_URL=https://example.com
+USERNAME=testuser
+PASSWORD=123456
+HEADLESS=false
+MAX_LOGIN_RETRY=2
